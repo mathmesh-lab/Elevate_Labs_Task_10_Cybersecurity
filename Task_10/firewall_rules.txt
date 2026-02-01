@@ -1,0 +1,15 @@
+Firewall configured using UFW on Kali Linux.
+
+1. Allowed Ports:
+- SSH (22)
+- HTTP (80)
+
+2. Blocked Ports:
+- FTP (21)
+
+4. Blocked Dummy IP:
+- 192.168.1.100 (simulated malicious IP)
+
+Firewall logging enabled to monitor traffic.
+
+This configuration reduces attack surface and improves system security.
